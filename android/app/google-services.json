@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "255904510190",
+    "firebase_url": "https://mow-db-default-rtdb.firebaseio.com",
+    "project_id": "mow-db",
+    "storage_bucket": "mow-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255904510190:android:1c1b8f3864dacd22f803ff",
+        "android_client_info": {
+          "package_name": "com.example.car_controller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzf65JG0x8oNHPOO4wZG4TsaEbHM3dC4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255904510190:android:334e6ae6c98c358ef803ff",
+        "android_client_info": {
+          "package_name": "com.example.side_project_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzf65JG0x8oNHPOO4wZG4TsaEbHM3dC4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
